@@ -62,7 +62,6 @@ begin
     TPanel(AControl).Color := CE_SURFACE;
     TPanel(AControl).ParentBackground := False;
     TPanel(AControl).BevelOuter := bvNone;
-    TPanel(AControl).BorderStyle := bsNone;
   end
   else if AControl is TCustomEdit then
   begin
