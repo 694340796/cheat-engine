@@ -18,6 +18,7 @@ uses
   , Windows
   {$endif};
 
+{$ifdef windows}
 function DwmSetWindowAttribute(hwnd: HWND; dwAttribute: DWORD;
   pvAttribute: Pointer; cbAttribute: DWORD): HRESULT; stdcall;
   external 'dwmapi.dll';
@@ -92,7 +93,7 @@ begin
     TCustomListBox(AControl).Color := CE_SURFACE;
     TCustomListBox(AControl).Font.Color := CE_TEXT;
   end
-  else if AControl is TCustomPageControl then
+  else if AControl is TPageControl then
     AControl.Color := CE_SURFACE
   else if AControl is TGroupBox then
   begin
