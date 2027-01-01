@@ -13,11 +13,10 @@ procedure ApplyWin11DarkTheme(AForm: TCustomForm);
 implementation
 
 uses
-  BetterControls;
-
-{$ifdef windows}
-uses
-  Windows;
+  BetterControls
+  {$ifdef windows}
+  , Windows
+  {$endif};
 
 function DwmSetWindowAttribute(hwnd: HWND; dwAttribute: DWORD;
   pvAttribute: Pointer; cbAttribute: DWORD): HRESULT; stdcall;
