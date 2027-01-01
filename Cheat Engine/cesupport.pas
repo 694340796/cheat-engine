@@ -9,7 +9,7 @@ uses
   windows, activex, comobj,
   {$endif}
   lclintf, Classes, SysUtils,forms, controls, LMessages,
-  ExtCtrls, Graphics, FileUtil, LazFileUtils, Dialogs, math;
+  ExtCtrls, Graphics, FileUtil, Dialogs, math;
 
 type TADWindow=class(TCustomForm)
   private
@@ -191,7 +191,7 @@ begin
 
 
 
-        url:=getbase+'?cewidth='+inttostr(clientwidth)+'&ceheight='+inttostr(clientheight)+'&fn='+extractfilename(ExtractFileNameWithoutExt(application.ExeName))+'&counter='+inttostr(counter)+getoptionalstring;
+        url:=getbase+'?cewidth='+inttostr(clientwidth)+'&ceheight='+inttostr(clientheight)+'&fn='+ChangeFileExt(ExtractFileName(application.ExeName), '')+'&counter='+inttostr(counter)+getoptionalstring;
         browser.Navigate(url);
 
       end;
