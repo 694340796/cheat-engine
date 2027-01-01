@@ -8462,7 +8462,6 @@ var
 
   rname: string;
 begin
-  ApplyWin11DarkTheme(Self);
   if onetimeonly then
     exit;
 
@@ -8965,6 +8964,10 @@ begin
     caption:=caption+' (Admin)';
 
   askAboutRunningAsAdmin:=true;
+
+  // Apply after CE finishes initializing and restoring control colors.
+  ApplyWin11DarkTheme(Self);
+  Invalidate;
 
 end;
 
