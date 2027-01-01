@@ -21,7 +21,7 @@ uses
   , macport,LCLVersion, UTF8Process, macportdefines, fgl, networkInterfaceApi,
   networkInterface,
 
-  betterControls;     //last one
+  betterControls, CEWin11Theme;     //last one
   {$endif}
 
   {$ifdef windows}
@@ -8462,6 +8462,7 @@ var
 
   rname: string;
 begin
+  ApplyWin11DarkTheme(Self);
   if onetimeonly then
     exit;
 
